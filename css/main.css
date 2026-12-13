@@ -606,7 +606,8 @@ MOBILE__BODY/SIDEBAR/HEADER NAV--CASE STUDY CSS
     grid-row: 2;
 }
 
-.hamburger-links.active {
+.hamburger-links.active,
+.arrow-links.active {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -615,23 +616,61 @@ MOBILE__BODY/SIDEBAR/HEADER NAV--CASE STUDY CSS
 }
 
 .sidebar {
-    background-color: red;
     border: 2px solid black;
-    width: 80%;
+    border-radius: 10px;
+    width: 90%;
     display: grid;
-    grid-template-columns: 1fr auto;
-    margin: 0;
-    padding: 10px 0;
+    grid-template-columns: 1fr;
+    margin: 20px auto;
+    padding: 15px;
 }
 
-.sidebar h3 {}
+.arrow h3 {
+    color: white;
+}
 
 .arrow {
-    background-color: green;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    outline: 3px solid var(--gold);
+    border-radius: 10px;
     font-size: 1rem;
     padding: 0.5rem 0.5rem;
     cursor: pointer;
+    color: var(--gold);
+    width: 100%;
 }
+
+.arrow-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px 24px 10px;
+    color: white;
+    display: none;
+}
+
+.arrow-links a {
+    text-decoration: none;
+}
+
+hr {
+    background-color: var(--gold);
+    height: 3px;
+    width: 100%;
+    margin: 10px auto;
+}
+
+.back-arrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.5rem;
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+}
+
 
 /* =======================================================
 TABLET STYLES

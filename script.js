@@ -1,6 +1,17 @@
-var hamburger = document.querySelector('.hamburger');
-var hamburgerLinks = document.querySelector('.hamburger-links');
+const hamburger = document.querySelector('.hamburger');
+const hamburgerLinks = document.querySelector('.hamburger-links');
+const arrow = document.querySelector('.arrow');
+const arrowLinks = document.querySelector('.arrow-links');
 
-hamburger.addEventListener('click', function () {
-    hamburgerLinks.classList.toggle('active');
-});
+
+function addToggle(trigger, panel) {
+    if (!trigger || !panel) return;
+
+    trigger.addEventListener('click', function () {
+        const isOpen = panel.classList.toggle('active');
+        trigger.setAttribute('aria-expanded', isOpen);
+    });
+}
+
+addToggle(hamburger, hamburgerLinks)
+addToggle(arrow, arrowLinks);
