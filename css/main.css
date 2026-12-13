@@ -618,8 +618,24 @@ BODY & SIDEBAR & HEADER NAV--CASE STUDY CSS
 
 .sidebar {
     background-color: red;
+    border: 2px solid black;
+    width: 80%;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    /* display: flex;
+    flex-direction: column; */
+    margin: 0;
+    padding: 10px 0;
 }
 
+.sidebar h3 {}
+
+.arrow {
+    background-color: green;
+    font-size: 1rem;
+    padding: 0.5rem 0.5rem;
+    cursor: pointer;
+}
 
 /* =======================================================
 TABLET STYLES
