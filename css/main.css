@@ -127,11 +127,9 @@ nav ul li a:hover {
 .cta-link {
     background-color: transparent;
     color: var(--secondary-text);
-    padding: 8px 16px;
     border-radius: 20px;
-    border: 1px solid var(--plum);
+    padding: 4px;
     font-size: var(--nav-font-size);
-    letter-spacing: 0.05em;
     transition: background-color 0.2s ease, color 0.2s ease;
 }
 
@@ -569,7 +567,7 @@ button:hover {
 
 
 /* -------------------------------------------------------
-BODY & SIDEBAR & HEADER NAV--CASE STUDY CSS
+MOBILE__BODY/SIDEBAR/HEADER NAV--CASE STUDY CSS
  ------------------------------------------------------- */
 .caseStudy-body {
     margin: 0;
@@ -622,8 +620,6 @@ BODY & SIDEBAR & HEADER NAV--CASE STUDY CSS
     width: 80%;
     display: grid;
     grid-template-columns: 1fr auto;
-    /* display: flex;
-    flex-direction: column; */
     margin: 0;
     padding: 10px 0;
 }
@@ -649,15 +645,25 @@ TABLET STYLES
     }
 
     /* -------------------------------------------------------
-SIDEBAR & HEADER NAV--CASE STUDY CSS
+TABLET__SIDEBAR/HEADER NAV--CASE STUDY CSS
  ------------------------------------------------------- */
-    .hamburger {
-        display: block;
+    #caseStudy-nav-bar {
+        display: grid;
+        grid-template-columns: 1fr auto;
     }
 
-    .hamburger-links {
+    .hamburger {
         display: none;
-        flex-direction: column;
+    }
+
+    .hamburger-links,
+    .hamburger-links.active {
+        display: flex;
+        flex-direction: row;
+        grid-column: 2;
+        grid-row: 1;
+        gap: 0.5rem;
+        padding: 0;
     }
 
 }
@@ -755,7 +761,7 @@ DESKTOP STYLES
     }
 
     /* -------------------------------------------------------
-SIDEBAR & HEADER NAV--CASE STUDY CSS
+DESKTOP__BODY/SIDEBAR/HEADER NAV--CASE STUDY CSS
  ------------------------------------------------------- */
     .hamburger {
         display: none;
