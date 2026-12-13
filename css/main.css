@@ -141,18 +141,6 @@ nav ul li a:hover {
 }
 
 /* -------------------------------------------------------
-SIDEBAR & HEADER NAV--CASE STUDY CSS
- ------------------------------------------------------- */
-#main-nav {
-    background-color: yellow;
-}
-
-.sidebar {
-    background-color: red;
-}
-
-
-/* -------------------------------------------------------
 Hero
  ------------------------------------------------------- */
 .header-content {
@@ -580,6 +568,59 @@ button:hover {
 }
 
 
+/* -------------------------------------------------------
+BODY & SIDEBAR & HEADER NAV--CASE STUDY CSS
+ ------------------------------------------------------- */
+.caseStudy-body {
+    margin: 0;
+}
+
+#caseStudy-nav-bar {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+}
+
+.dev-name {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.hamburger {
+    color: var(--gold);
+    background-color: white;
+    font-size: 1.5rem;
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+    grid-column: 2/-1;
+    grid-row: 1;
+    border: 2px solid var(--gold);
+}
+
+.hamburger-links {
+    color: white;
+    display: none;
+    list-style: none;
+    grid-column: 1/-1;
+    grid-row: 2;
+}
+
+.hamburger-links.active {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.sidebar {
+    background-color: red;
+}
+
+
 /* =======================================================
 TABLET STYLES
 ========================================================*/
@@ -590,6 +631,19 @@ TABLET STYLES
         display: block;
         margin: auto;
     }
+
+    /* -------------------------------------------------------
+SIDEBAR & HEADER NAV--CASE STUDY CSS
+ ------------------------------------------------------- */
+    .hamburger {
+        display: block;
+    }
+
+    .hamburger-links {
+        display: none;
+        flex-direction: column;
+    }
+
 }
 
 
@@ -683,4 +737,16 @@ DESKTOP STYLES
     .social-links-container {
         padding-bottom: 40px;
     }
+
+    /* -------------------------------------------------------
+SIDEBAR & HEADER NAV--CASE STUDY CSS
+ ------------------------------------------------------- */
+    .hamburger {
+        display: none;
+    }
+
+    .hamburger-links {
+        display: flex;
+    }
+
 }
